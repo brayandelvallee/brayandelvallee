@@ -1,6 +1,6 @@
 # Hola, soy Brayan Trujillo del Valle 👋
 
-### Analista de Datos | Administrador de Empresas | MBA (en curso) | Cali, Colombia
+### Analista de Datos | Administrador de Empresas | MBA | Cali, Colombia
 
 Transformo información financiera y operativa en reportes e indicadores que apoyan la toma de decisiones, fortalecen los controles internos y contribuyen al cumplimiento normativo. Combino visión de negocio con herramientas de inteligencia de negocios, sistemas ERP, automatización e Inteligencia Artificial.
 
